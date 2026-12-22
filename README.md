@@ -9,7 +9,7 @@ brew tap steer-org/tap
 brew install --cask steer-org/tap/steer
 ```
 
-首次连接时按 macOS 提示允许网络扩展和 VPN 配置。新版本的安装包和校验文件见 [GitHub Releases](https://github.com/steer-org/steer/releases)。迁移前的 0.15.9 仍使用原发布地址和校验值。
+首次连接时按 macOS 提示允许网络扩展和 VPN 配置。新版本的安装包和校验文件见 [GitHub Releases](https://github.com/steer-org/steer/releases)。0.15.9 已迁移到此处，安装包和校验值不变。
 
 ## 从旧 Tap 迁移
 
