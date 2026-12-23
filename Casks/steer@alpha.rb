@@ -1,6 +1,6 @@
 cask "steer@alpha" do
-  version "0.16.0-alpha.3"
-  sha256 "dd570aa6b09598b1c4c7e37b3acb034a6fe10f09701239a5f10cb245959c5e0d"
+  version "0.16.0-alpha.4"
+  sha256 "b8d69b23f6ba483921da349d4856c696907e9d368082c500a3d786844f3bbecd"
 
   url "https://github.com/steer-org/steer/releases/download/v#{version}/steer-macos-arm64.zip"
   name "Steer"
